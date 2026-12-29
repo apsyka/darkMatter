@@ -1,8 +1,7 @@
 {
     "name": "Dark Matter",
     "id": "23c19b61-2109-40c0-925e-b475ddb73564",
-    "version": 1,
-    "icon": "./images/Dark Matter.png",
+    "icon": "./icons/The Tatterdemalion.png",
     "meta": {
         "dirty": [],
         "french_punctuation": false,
@@ -10037,6 +10036,45 @@
             },
             "encounter_number": "9",
             "encounter_set": "5f527d21-8110-4b71-aa99-d0e15cd9ca9f"
+        },
+        {
+            "name": "Dark Matter",
+            "id": "5c17dd66-84e5-44e2-ad8d-a71228d4d754",
+            "amount": 1,
+            "project_number": "0",
+            "front": {
+                "collection_icon": " ",
+                "collection_number": " ",
+                "collection_total": " ",
+                "text": "<i>Dear friends,\n\nWhen the stars are right, impossible things come to pass. Without the dedication of many souls, this campaign would never have seen the light of day. May they be thanked, from the bottom of our hearts to the shores of distant stars.</i>\n\n<b>To Axolotl</b>, <i>who first dared to give shape to this tale of forbidden wonders and unspeakable truths.</i>\n\n<b>To Tokeeto and Christopher Jennings</b>, <i>creators of Shoggoth and Strange Eons, without whom these cards would never have crossed the threshold into our reality.</i>\n\n<b>To the community</b>, <i>and to all those who helped to bring this otherworldly vision to life.</i>\n\n<b>To all of you</b>, <i>who have waited with the patience of the Great Old Ones, lurking beyond the stars.</i>\n\n<i>Safe travels.</i>\n \n",
+                "type": "story"
+            },
+            "back": {
+                "name": " ",
+                "copyright": " ",
+                "collection_icon": " ",
+                "collection_number": " ",
+                "collection_total": " ",
+                "encounter_icon": " ",
+                "label": " ",
+                "template": "./images/intro_card.png",
+                "template_bleed": true,
+                "type": "scenario"
+            },
+            "encounter_number": "0",
+            "encounter_set": "c6ac1240-ea35-4d7f-8f36-c00f86e505d7",
+            "enumerated": "manual"
+        },
+        {
+            "name": "Blank",
+            "id": "7560261d-aebe-43b6-8c58-5084f8a3b2dc",
+            "front": {
+                "type": "act_agenda_full"
+            },
+            "back": {
+                "type": "scenario"
+            },
+            "encounter_set": "c6ac1240-ea35-4d7f-8f36-c00f86e505d7"
         }
     ],
     "encounter_sets": [
@@ -10593,6 +10631,28 @@
             "cards": [],
             "card_amount": 4,
             "order": 24
+        },
+        {
+            "name": "print",
+            "id": "c6ac1240-ea35-4d7f-8f36-c00f86e505d7",
+            "icon": "./icons/The Tatterdemalion.png",
+            "meta": {
+                "location_active_layout": "e083ec35-a695-45e6-9f79-f1242c545405",
+                "location_layouts": [
+                    {
+                        "name": "Layout 1",
+                        "id": "e083ec35-a695-45e6-9f79-f1242c545405",
+                        "fixed_length_arrows": false,
+                        "hide_mode": false,
+                        "nodes": {},
+                        "show_arrows": true,
+                        "snap_enabled": false
+                    }
+                ],
+                "tts": {}
+            },
+            "cards": [],
+            "order": 999
         }
     ],
     "guides": [
@@ -10794,5 +10854,6 @@
         "de": "project_de.json",
         "fr": "project_fr.json",
         "pl": "project_pl.json"
-    }
+    },
+    "version": 1
 }

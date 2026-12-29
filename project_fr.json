@@ -2460,11 +2460,19 @@
                 "text": "Chaque investigateur est <b>tué</b>. Les investigateurs ont perdu la campagne. Il n'y a aucune conclusion."
             }
         },
+        "5c17dd66-84e5-44e2-ad8d-a71228d4d754": {
+            "name": "Matière Noire",
+            "project_number": "999",
+            "front": {
+                "text": "<i>Chers amis,\n\nQuand les étoiles sont propices, des événements impossibles se produisent. Sans le dévouement de bien des âmes, cette campagne n'aurait jamais vu le jour. Qu'elles en soient ici remerciées, du fond du cœur jusqu'aux confins du cosmos.<i>\n\n<b>À Axolotl</b>, <i>qui, le premier, osa donner forme à cette histoire de merveilles interdites et de vérités indicibles.</i>\n<b>À Tokeeto et Christopher Jennings</b>, <i>créateurs de Shoggoth et de Strange Eons, sans lesquels ces cartes n'auraient jamais franchi le seuil de notre réalité.</i>\n<b>À Chertref</b>, <i>qui traduisit ces pages sans y perdre tout à fait la raison.</i>\n<b>À la communauté</b>, <i>et à tous ceux qui ont contribué à donner vie à cette vision d'un autre monde.</i>\n<b>À vous tous</b>, <i>qui avez attendu avec la patience des Grands Anciens, tapis au-delà des étoiles.\n\nBon voyage.</i>\n \n\n<right><size 80><font \"./fonts/Bonechiller.ttf\">Apsyka</font>\n"
+            },
+            "encounter_number": "999"
+        },
         "5c450fcb-0da3-4425-a234-d799947c2855": {
             "name": "Qui suis-Je ?",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Maintenant que l’alimentation du vaisseau a été rétablie et que la menace a été stoppée, vous pouvez réexaminer la chambre de cryogénisation dans laquelle vous hiberniez. L’ordinateur de votre caisson mentionne des informations et des dates qui vous sont inconnues, mais que vous savez instinctivement se référer à vous et à votre véritable histoire. Selon le panneau de contrôle, vous étiez un citoyen de la Coalition des Colonies Unies, né en 2127 dans une ville nommée New-Brooklyn.\nVous lisez que l’IA du vaisseau a lancé une simulation et y a intégré plusieurs membres d’équipage endormis. Vous essayez d’en apprendre davantage, mais une procédure de protection s’enclenche et éteint l’affichage avant que vous ne puissiez continuer.</blockquote>\nChaque investigateur dans votre lieu inscrit 1 trait sous sa mention « Souvenirs ».\nVous avez le droit de chercher une carte parmi les 6 cartes du dessus de votre deck et de la piocher. Mélangez votre deck.\nAjoutez cette carte à la pile de victoire.\n ",
+                "text": "<blockquote>Maintenant que l’alimentation du vaisseau a été rétablie et que la menace a été stoppée, vous pouvez réexaminer la chambre de cryogénisation dans laquelle vous hiberniez. L’ordinateur de votre caisson mentionne des informations et des dates qui vous sont inconnues, mais que vous savez instinctivement se référer à vous et à votre véritable histoire. Selon le panneau de contrôle, vous étiez un citoyen de la Coalition des Colonies Unies, né en 2127 dans une ville nommée New-Brooklyn.\nVous lisez que l’IA du vaisseau a lancé une simulation et y a intégré plusieurs membres d’équipage endormis. Vous essayez d’en apprendre davantage, mais une procédure de protection s’enclenche et éteint l’affichage avant que vous ne puissiez continuer.</blockquote>\nChaque investigateur dans votre lieu inscrit 1 trait sous sa mention « Souvenirs ».\nVous avez le droit de chercher une carte parmi les 6 cartes du dessus de votre deck et de la piocher. Mélangez votre deck.\nAjoutez cette carte à la pile de victoire.\n ",
                 "victory": "Victoire 1."
             },
             "back": {
@@ -3025,12 +3033,18 @@
                 "type": "fullart_scanning_back"
             }
         },
+        "7560261d-aebe-43b6-8c58-5084f8a3b2dc": {
+            "amount": 1,
+            "project_number": "0",
+            "encounter_number": "0",
+            "enumerated": "manual"
+        },
         "768b569e-4c6b-42f7-ae0f-db170222d03b": {
             "name": "Choisi par Lui",
             "front": {
                 "name": "<name>",
                 "flavor_text": "",
-                "text": "<rev> Attachez <name> à un soutien <t>Objet</t>, <t>Sort</t> ou <t>Allié</t> que vous contrôlez et qui peut quitter le jeu.\n<for> À la fin de votre tour : subissez 2 dégâts directs et mélangez le soutien attaché dans votre deck. \n<act> : retirez le soutien attaché de la partie.",
+                "text": "<rev> Attachez <name> à un soutien <t>Objet</t>, <t>Sort</t> ou <t>Allié</t> que vous contrôlez et qui peut quitter le jeu.\n<for> À la fin de votre tour : subissez 2 dégâts directs et mélangez le soutien attaché dans votre deck. \n<act> : retirez le soutien attaché de la partie.",
                 "traits": "Sortilège."
             }
         },
@@ -3128,12 +3142,17 @@
                 "type": "fullart_scanning_back"
             }
         },
+        "813fc891-693f-4a56-a45a-24dd6544a98d": {
+            "front": {
+                "type": "act"
+            }
+        },
         "81415300-1536-4281-8271-00b7d1375ec7": {
             "name": "Effondrement de la Caverne",
             "front": {
                 "name": "<name>",
-                "flavor_text": "<size 62>« Tout s'écroule ! Courez ! »",
-                "text": "<rev> Chaque investigateur dans un lieu <t>Grotte</t> doit effectuer un test de <agi> (3). Chaque investigateur qui échoue subit 1 dégât et perd 1 action.",
+                "flavor_text": "<size 62>« Tout s'écroule ! Courez ! »",
+                "text": "<rev> Chaque investigateur dans un lieu <t>Grotte</t> doit effectuer un test de <agi> (3). Chaque investigateur qui échoue subit 1 dégât et perd 1 action.",
                 "traits": "Risque."
             }
         },
