@@ -1,0 +1,37 @@
+/* ==== Texte général : césures, listes, titres ==== */
+
+/* ---- césures ---- */
+body {
+  hyphens: auto;
+  hyphenate-before: 3;   /* au moins 3 lettres avant le tiret */
+  hyphenate-after: 3;    /* au moins 3 lettres après */
+  hyphenate-lines: 2;    /* au plus 2 lignes coupées d'affilée */
+}
+
+h1, h2, h3, h4,
+ul li, ol li,
+.quote, .quote *,
+.right, .right * { hyphens: none; }
+
+.resolution_box li { hyphens: auto; }
+
+.nobr {
+  white-space: nowrap;   /* aucun retour à la ligne à l'intérieur */
+  hyphens: none;
+}
+
+/* ---- titres ---- */
+h3.green { color: #2c6560; }
+
+/* ---- listes ---- */
+li { text-align: justify; }
+
+/* sous-liste de difficultés sur 2 colonnes, façon FFG */
+ul.diff {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  grid-auto-flow: column;
+  column-gap: 1em;
+}
+ul.diff > li { margin-bottom: .3em; }

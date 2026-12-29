@@ -1,0 +1,87 @@
+/* ==== Écran d'archive K2-PS187 (:::ecran) ==== */
+
+/* ---- cadre ---- */
+.ecran {
+  border: 0.5mm solid #1c2a2c;
+  border-radius: 2mm;
+  background: #dfe8e5 url("../scanlines.png") repeat;
+  background-size: 3mm 3mm;
+  box-shadow: 0.6mm 0.9mm 2mm rgba(0,0,0,.35), inset 0 0 4mm rgba(28,60,58,.35);
+  padding: 0 4.5mm;
+  margin: 1em 0;
+  overflow: hidden;
+}
+.ecran p {
+  font-style: italic;
+  hyphens: auto;
+}
+
+/* ---- texte machine ---- */
+.ecran-mono,
+.ecran-bar {
+  font-family: "DejaVu Sans Mono", "Courier New", monospace;
+  font-style: normal !important;
+}
+
+/* ---- barres du haut et du bas (.fin) ---- */
+.ecran-bar {
+  background: #1c2a2c;
+  color: #8fe0d3;
+  font-size: 6.6pt;
+  line-height: 1.35;
+  text-align: left !important;
+  hyphens: none !important;
+  padding: 1.6mm 4.5mm;
+  margin: 0 -4.5mm 3mm -4.5mm !important;
+}
+.ecran-bar.fin { margin: 3mm -4.5mm 0 -4.5mm !important; }
+.ecran-bar b { color: #e8fffb; }
+
+/* ---- titres ---- */
+.ecran-warn {
+  background: #8b1e1e;
+  color: #ffe9e4;
+  font-size: 7pt;
+  font-weight: bold;
+  text-align: center !important;
+  text-transform: uppercase;
+  padding: 0.7mm;
+  margin: 0 0 2.5mm 0 !important;
+}
+.ecran-title {
+  color: #1f4d48;
+  font-family: Teutonic;
+  font-size: 19pt;
+  font-style: normal !important;
+  line-height: 1;
+  text-align: center !important;
+  margin: 0 0 0.5mm 0 !important;
+}
+.ecran-sub {
+  color: #2c6560;
+  font-size: 6.8pt;
+  text-align: center !important;
+  margin: 0 0 2.5mm 0 !important;
+}
+.ecran-seq {
+  color: #1f4d48;
+  font-size: 7pt;
+  font-weight: bold;
+  text-align: left !important;
+  border-left: 0.8mm solid #2c6560;
+  padding-left: 1.5mm;
+  margin: 2.8mm 0 1.2mm 0 !important;
+}
+
+/* ---- glitch : de j1 (discret) à j5 (criard) ---- */
+.ecran-glitch {
+  color: #6f8582;
+  font-size: 5.5pt;
+  text-align: left !important;
+  margin: 0.6mm 0 0 0 !important;
+}
+.ecran-glitch .j1 { color: #6f8582; }
+.ecran-glitch .j2 { color: #8a7a3a; }
+.ecran-glitch .j3 { color: #9c7a1c; font-weight: bold; }
+.ecran-glitch .j4 { color: #a8780e; font-weight: bold; font-size: 1.15em; }
+.ecran-glitch .j5 { color: #b07a00; font-weight: bold; font-size: 1.35em; }

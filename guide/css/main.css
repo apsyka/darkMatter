@@ -1,0 +1,10 @@
+/* ============================================================
+   MATIÈRE NOIRE — guide stylesheet
+   Single entry point, called from the intro.
+   Add one @import line per new file.
+   Paths are relative to this file.
+   ============================================================ */
+
+@import url("common.css");      /* césures, listes, titres */
+@import url("ecran.css");       /* Interlude I : écrans K2-PS187 (:::ecran) */
+@import url("fiches.css");      /* La Recherche du Fragment : destinations (:::fiche) */
