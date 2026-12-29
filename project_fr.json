@@ -6311,12 +6311,8 @@
                     {
                         "id": "78e6230a-a034-48f0-989c-b8221ad5a26f",
                         "scope": {
-                            "card_ids": [
-                                "46f6e564-d315-4fea-ad68-a6601f6c33f6"
-                            ],
-                            "encounter_set_ids": [
-                                "6829efb8-f09f-4c94-b0f5-8069d767be9a"
-                            ],
+                            "card_ids": [],
+                            "encounter_set_ids": [],
                             "type": "all"
                         },
                         "settings": {
@@ -6328,6 +6324,7 @@
                             "folder": null,
                             "format": "png",
                             "include_backs": false,
+                            "output_path": "C:/Users/jbalota/Documents/GitHub/darkMatter_Fork/DM_Cartes.pdf",
                             "quality": 100,
                             "rounded": false,
                             "size_label": "FFG 1453×2079 px",
